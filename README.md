@@ -21,7 +21,7 @@ learning-python/
 ├── task_manager/      # Project: CLI task manager (classes, JSON, file I/O)
 ├── docs/
 │   ├── LEARNING_LOG.md  # Chronological journal of every session
-│   └── MASTER_PLAN.md   # 24-month roadmap and working rules
+│   └── DOCSTRING_TEMPLATE.md  # Template for LeetCode file docstrings
 ├── hello.py
 └── README.md
 ```
