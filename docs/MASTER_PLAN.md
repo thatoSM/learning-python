@@ -76,6 +76,7 @@ imagine" possible: idea → architecture → working code → deployed product
 - SA Universal Translator (deferred SaaS — already logged)
 - AI CV Reviewer for SA graduates (deferred SaaS — already logged)
 - SmallBiz AI via WhatsApp (deferred SaaS — already logged)
+- SA Services Tracker v2: offline reporting during outages over a Bluetooth / Wi-Fi Direct mesh, so phones pass reports to each other until one gets signal. Only after v1 is deployed.
 - [new ideas go here, one line each, with date]
 
 ### Robotics / autonomy / defence-tech track
@@ -135,6 +136,54 @@ Candidate additions for monthly review
 2. Inference performance: quantization and latency measurement, alongside Phase 4 cost tracking.
 3. Phase 5 differentiator option: a deployed computer-vision project, ideally merged with the capstone.
 4. Application milestone: apply once there are 2-3 strong deployed projects.
+
+### Capstone (upgraded): trilingual voice-to-robot
+I speak a command and a robot does it. It understands Sesotho first, then isiZulu, then Afrikaans, including code-switching (mixing languages, and English, in one sentence).
+
+Pipeline
+1. Speech to text: Meta MMS ASR, run locally.
+2. Text to intent: Gemini free tier turns the text into a command.
+3. The command comes out as JSON with a fixed shape that I check before using it.
+4. The JSON becomes a ROS 2 action goal.
+5. The Nav2 robot from sim lessons L4 to L7 carries it out.
+
+Build order: Sesotho only, end to end, in simulation. Then isiZulu. Then Afrikaans. Then code-switching. Each step needs its own accuracy test before the next one starts.
+
+Two checks before this becomes a product (honest notes, not blockers for the student build):
+- Meta MMS models are released under a non-commercial licence (CC-BY-NC 4.0). Fine for learning and research. Before any paid use I need a commercially licensed model or my own fine-tuned one.
+- Gemini free tier content may be used by Google to improve its products. Do not send real customer audio or transcripts through the free tier. A paid tier or a local model is needed once real users are involved.
+
+### Long-term: robotics company
+A first job or internship still comes first. The company path runs alongside it and does not replace it.
+
+Order (do not skip steps):
+1. Finish the capstone in simulation.
+2. Validate: talk to about 10 potential users (mining safety, farm and security, university robotics labs). Ask about their problem, not my product.
+3. Register a company on CIPC only after someone says yes (a pilot, a letter of intent, or a payment).
+4. Funding: TIA grant (up to about R200k, check current rules before applying) or seed funds.
+5. Buy my own hardware at scale only once the software is earning.
+
+### Moat: what makes this hard to copy
+The code is not the moat. Anyone can copy a pipeline. The moat is:
+- Speech data: recorded Sesotho, isiZulu and Afrikaans commands, with consent and correct transcripts.
+- Domain vocabulary: the real words used in mines, farms and security work.
+- Customers and the trust that comes with them.
+- Published accuracy evals: word error rate and command success rate per language, measured and public.
+
+Data collection starts now. Every recording needs written consent and a note of how it will be used (POPIA).
+
+### Community
+- Sesotho 60-second tech Shorts: one idea per video, explained in Sesotho.
+- Sebokeng weekend code club: teaches local learners, is a future hiring pool, and can feed the speech data pipeline.
+- Anyone under 18 needs signed guardian consent before joining, and before any recording of their voice.
+
+### Hardware budget (approved only after the simulation capstone works)
+- Raspberry Pi 5, 4GB
+- RPLIDAR A1
+- 2WD chassis with wheel encoders
+- Battery
+- USB microphone
+Estimated total: about R5,500 to R6,500. Nothing is bought before the robot works in simulation.
 
 ## 2. WHO I AM / CONSTRAINTS
 
