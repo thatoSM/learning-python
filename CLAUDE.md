@@ -62,7 +62,7 @@ facilitate O(1) positional retrieval."
   straight into the submit window.
 - Reword the problem statement in my own words. Never copy it from LeetCode.
 - Name files with a three digit prefix, for example `704_binary_search.py`.
-- Use the docstring template in `docs/MASTER_PLAN.md`.
+- Use the docstring template in `docs/DOCSTRING_TEMPLATE.md`.
 - Local test lines at the bottom of the file are for running here only. They
   are left out when pasting into LeetCode.
 
@@ -80,7 +80,7 @@ facilitate O(1) positional retrieval."
 ## Session structure
 
 - Day numbers are worked days, not calendar days. Gaps between sessions are
-  normal and are logged in `docs/MASTER_PLAN.md` section 0.5. Never infer my
+  normal and are logged in the master plan (section 0.5), which now lives in my private `master-plan` repo. Never infer my
   day number from dates. Never suggest doubling workload to catch up. I resume
   at the next day number.
 - End every working session with a paste-ready opener for the next session:
